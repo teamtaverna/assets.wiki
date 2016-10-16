@@ -1,5 +1,5 @@
 
-# Workflow
+### General Workflow
 * Pick a card on the `To Do` list on the [Trello board](https://trello.com)
 * Add yourself as a member and move it to `In Progress` list
 * Every Github issue has a corresponding Trello card with said issue's link. However, if there is no issue link, create a Github issue and add the link to as part of the description on the Trello card.
