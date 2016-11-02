@@ -20,4 +20,4 @@
   + [Model Layer]()
 + Contributors Guide
   + [Workflow]()
-  + [PR Conventions]()
+  + [PR Conventions](https://github.com/teamtaverna/taverna/wiki/pr-conventions)
