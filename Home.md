@@ -6,13 +6,15 @@
 + A system flexible enough to be applied in just about any food menu management use-case yet simple enough to be deployed in a jiffy!
 
 
-#### see glossary
+#### See glossary
 + Taverna Core
   + [API Reference]()
 + Taverna Web Client
   + [Getting Started]()
-+ Taverna Slack Integration
-  + [Services, Getting started]()
++ Taverna Integrations
+  + [Slack, Getting started]()
+  + [AnotherOne, Getting started]()
 + Taverna
+  + [Terms and Definitions]()
   + [HLA]()
-  + [MODEL LAYER]()
+  + [Model Layer]()
