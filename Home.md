@@ -15,6 +15,9 @@
   + [Slack, Getting started]()
   + [AnotherOne, Getting started]()
 + Taverna
-  + [Terms and Definitions]()
+  + [Terms and Definitions](https://github.com/teamtaverna/taverna/wiki/definitions)
   + [HLA]()
   + [Model Layer]()
++ Contributors Guide
+  + [Workflow]()
+  + [PR Conventions]()
