@@ -1,4 +1,4 @@
-NB: This is to prevent migration clashes
+**NB: This is to prevent migration clashes**
 
 If you created a new migration file while working with django models, just before you merge to staging:
 
