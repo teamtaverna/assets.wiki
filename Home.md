@@ -8,15 +8,15 @@
 
 ### Quick Guide
 + Taverna Core
-  + [API Reference](https://github.com/teamtaverna/taverna/wiki/_API Reference)
+  + [API Reference](https://github.com/teamtaverna/taverna/wiki/_API-Reference)
 + Taverna Web Client
-  + [Set up and Installation](https://github.com/teamtaverna/taverna/wiki/_Getting started)
+  + [Set up and Installation](https://github.com/teamtaverna/taverna/wiki/_Getting-started)
 + Taverna Integrations
   + [Slack - Getting started](https://github.com/teamtaverna/taverna/wiki/_Slack)
 + Taverna
   + [Glossary](https://github.com/teamtaverna/taverna/wiki/_Glossary)
   + [HLA](https://github.com/teamtaverna/taverna/wiki/_HLA)
-  + [Model Layer](https://github.com/teamtaverna/taverna/wiki/_Model layer)
+  + [Model Layer](https://github.com/teamtaverna/taverna/wiki/_Model-layer)
 + Contributors Guide
   + [Workflow](https://github.com/teamtaverna/taverna/wiki/_Workflow)
-  + [PR Conventions](https://github.com/teamtaverna/taverna/wiki/_PR Conventions)
+  + [PR Conventions](https://github.com/teamtaverna/taverna/wiki/_PR-Conventions)
