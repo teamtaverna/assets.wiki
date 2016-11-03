@@ -1,6 +1,6 @@
 ## Timetable
 
-A timetable is the central entity or model of the platform. It represents/encapsulates the entire structure and scheduling of meals, menu-items, dishes, courses, options etc, served at a location, to a team or the entire organization. A timetable may be created for each location/department of the organization whose feeding requirements need to be managed separately from others. Timetables in Taverna are best suited for cafeteria systems where the menu is repeated after a period of time. This period, measured in days, is known as the cycle_length of the timetable. 
+A timetable is the central entity or model of the platform. It represents/encapsulates the entire structure and scheduling of meals, menu-items, dishes, courses, options etc, served at a location, to a team or the entire organization. A timetable may be created for each location/department of the organization whose feeding requirements need to be managed separately from others. Timetables in Taverna are best suited for food scheduling systems where the menu is repeated after a period of time. This period, measured in days, is known as the `cycle_length` of the timetable. 
 
 For better context, let us consider the case of Andela Lagos with a timetable that has a cycle length of 14 days (2 weeks) after which the food schedule is repeated. In this case:
 
