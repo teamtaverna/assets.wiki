@@ -1,16 +1,16 @@
 ## Timetable
 
-A timetable is the central entity or model of the platform. It represents/encapsulates the entire structure and scheduling of meals, menu-items, dishes, courses, options etc, served at a location, to a team or the entire organization. A timetable may be created for each location/department of the organization whose feeding requirements need to be managed separately from others. Timetables in Taverna are best suited for food scheduling systems where the menu is repeated after a period of time. This period, measured in days, is known as the `cycle_length` of the timetable. 
+A timetable is the central entity or model of the platform. It represents/encapsulates the entire structure and scheduling of meals, menu-items, dishes, courses, options etc, served at a location, to a team or the entire organization. A timetable may be created for each location/department of the organization whose feeding requirements need to be managed separately from others. Timetables in Taverna are best suited for food scheduling systems where the menu is repeated after a period of time. This period, measured in days, is known as the `cycle_length` of the timetable.
 
 For better context, let us consider the case of Andela Lagos with a timetable that has a cycle length of 14 days (2 weeks) after which the food schedule is repeated. In this case:
 
-* Monday of the first week is Cycle Day 1, 
-* Friday of the first week is Cycle Day 5, 
+* Monday of the first week is Cycle Day 1,
+* Friday of the first week is Cycle Day 5,
 * Sunday of the first week is Cycle Day 7.
-* Monday of the second week is Cycle Day 8, 
-* Friday of the second week is Cycle Day 12, 
-* Sunday of the second week is Cycle Day 14. 
-* Monday of the third week is Cycle Day 1 (again). 
+* Monday of the second week is Cycle Day 8,
+* Friday of the second week is Cycle Day 12,
+* Sunday of the second week is Cycle Day 14.
+* Monday of the third week is Cycle Day 1 (again).
 
 Note that meals may not be served on some cycle days e.g during weekends in Andela Lagos. The admin simply does not schedule any menu items on these days. Two properties, `ref_cycle_day` and `ref_cycle_date` are associated with a timetable to mark the reference cycle_day/date in time with which cycle_day for any other following date can be computed.
 
