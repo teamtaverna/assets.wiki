@@ -12,7 +12,7 @@ For better context, let us consider the case of Andela Lagos with a timetable th
 * Sunday of the second week is Cycle Day 14. 
 * Monday of the third week is Cycle Day 1 (again). 
 
-Note that meals may not be served on some cycle days e.g during weekends in Andela Lagos. The admin simply does not schedule any menu items on these days. Two properties, `ref_cycle_day` and `ref_cycle_date` are associated with a timetable to serve as the reference cycle_day/date in time with which cycle_day for any other following date can be computed.
+Note that meals may not be served on some cycle days e.g during weekends in Andela Lagos. The admin simply does not schedule any menu items on these days. Two properties, `ref_cycle_day` and `ref_cycle_date` are associated with a timetable to mark the reference cycle_day/date in time with which cycle_day for any other following date can be computed.
 
 ## UserProfile
 
