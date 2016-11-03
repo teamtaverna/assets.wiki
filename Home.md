@@ -7,16 +7,15 @@
 
 #### See glossary
 + Taverna Core
-  + [API Reference]()
+  + [API Reference](https://github.com/teamtaverna/taverna/wiki/_API Reference)
 + Taverna Web Client
-  + [Set up and Installation]()
+  + [Set up and Installation](https://github.com/teamtaverna/taverna/wiki/_Getting started)
 + Taverna Integrations
-  + [Slack, Getting started]()
-  + [AnotherOne, Getting started]()
+  + [Slack, Getting started](https://github.com/teamtaverna/taverna/wiki/_Slack)
 + Taverna
-  + [Terms and Definitions](https://github.com/teamtaverna/taverna/wiki/definitions)
-  + [HLA]()
-  + [Model Layer]()
+  + [Terms and Definitions](https://github.com/teamtaverna/taverna/wiki/_Definitions)
+  + [HLA](https://github.com/teamtaverna/taverna/wiki/_HLA)
+  + [Model Layer](https://github.com/teamtaverna/taverna/wiki/_Model layer)
 + Contributors Guide
   + [Workflow](https://github.com/teamtaverna/taverna/wiki/_Workflow)
   + [PR Conventions](https://github.com/teamtaverna/taverna/wiki/_PR Conventions)
