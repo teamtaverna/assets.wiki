@@ -13,12 +13,12 @@
   + [HLA](https://github.com/teamtaverna/taverna/wiki/_HLA)
   + [Model Layer](https://github.com/teamtaverna/taverna/wiki/_Model-layer)
 + Taverna Core
-  + [Getting Started](https://github.com/teamtaverna/core/blob/master/README.md)
+  + [Getting Started - Installation and Set Up](https://github.com/teamtaverna/core/blob/master/README.md)
   + [API Reference](https://github.com/teamtaverna/taverna/wiki/_API-Reference)
   + [Dealing With Migrations](https://github.com/teamtaverna/taverna/wiki/_Dealing-with-Migrations)
   + [Running Tests]()
 + Taverna Web Client
-  + [Set up and Installation](https://github.com/teamtaverna/taverna/wiki/_Getting-started)
+  + [Getting Started - Installation and Set Up](https://github.com/teamtaverna/taverna/wiki/_Getting-started)
   + [Running Tests]()
 + Taverna Integrations
   + [Slack - Getting started](https://github.com/teamtaverna/taverna/wiki/_Slack)
