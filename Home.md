@@ -13,6 +13,7 @@
   + [HLA](https://github.com/teamtaverna/taverna/wiki/_HLA)
   + [Model Layer](https://github.com/teamtaverna/taverna/wiki/_Model-layer)
 + Taverna Core
+  + [Getting Started](https://github.com/teamtaverna/core/blob/staging/README.md)
   + [API Reference](https://github.com/teamtaverna/taverna/wiki/_API-Reference)
 + Taverna Web Client
   + [Set up and Installation](https://github.com/teamtaverna/taverna/wiki/_Getting-started)
