@@ -12,7 +12,7 @@
 + [HLA](https://github.com/teamtaverna/taverna/wiki/_HLA)
 + [Model Layer](https://github.com/teamtaverna/taverna/wiki/_Model-layer)
 
-### Structure
+### Repositories
 
 + **[TAVERNA CORE](https://github.com/teamtaverna/core)** : Core is the power house of Taverna app, written in [Python3](https://www.python.org/downloads/) and [Django 1.9](https://www.djangoproject.com/download/). If you want to contribute to this project as a backend guy, the resources you need to get started fast can be found on the Taverna Core guide below.
 
