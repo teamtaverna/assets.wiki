@@ -1,6 +1,6 @@
 ![](https://github.com/teamtaverna/taverna/blob/master/brand/color%20-%20landscape.png?raw=true)
 
-### What Is Taverna?
+### What Taverna is
 
 + A versatile and extensible open source food menu management and review system for businesses.
 + A system flexible enough to be applied in just about any food menu management use-case yet simple enough to be deployed in a jiffy!
