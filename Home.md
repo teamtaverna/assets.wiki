@@ -5,12 +5,11 @@
 + A versatile and extensible open source food menu management and review system for businesses.
 + A system flexible enough to be applied in just about any food menu management use-case yet simple enough to be deployed in a jiffy!
 
-
 #### See glossary
 + Taverna Core
   + [API Reference]()
 + Taverna Web Client
-  + [Getting Started]()
+  + [Set up and Installation]()
 + Taverna Integrations
   + [Slack, Getting started]()
   + [AnotherOne, Getting started]()
