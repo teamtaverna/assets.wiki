@@ -5,15 +5,15 @@
 + A versatile and extensible open source food menu management and review system for businesses.
 + A system flexible enough to be applied in just about any food menu management use-case yet simple enough to be deployed in a jiffy!
 
-#### See glossary
+### Tour
 + Taverna Core
   + [API Reference](https://github.com/teamtaverna/taverna/wiki/_API Reference)
 + Taverna Web Client
   + [Set up and Installation](https://github.com/teamtaverna/taverna/wiki/_Getting started)
 + Taverna Integrations
-  + [Slack, Getting started](https://github.com/teamtaverna/taverna/wiki/_Slack)
+  + [Slack - Getting started](https://github.com/teamtaverna/taverna/wiki/_Slack)
 + Taverna
-  + [Terms and Definitions](https://github.com/teamtaverna/taverna/wiki/_Definitions)
+  + [Glossary](https://github.com/teamtaverna/taverna/wiki/_Glossary)
   + [HLA](https://github.com/teamtaverna/taverna/wiki/_HLA)
   + [Model Layer](https://github.com/teamtaverna/taverna/wiki/_Model layer)
 + Contributors Guide
