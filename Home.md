@@ -5,7 +5,7 @@
 + A versatile and extensible open source food menu management and review system for businesses.
 + A system flexible enough to be applied in just about any food menu management use-case yet simple enough to be deployed in a jiffy!
 
-### Tour
+### Quick Guide
 + Taverna Core
   + [API Reference](https://github.com/teamtaverna/taverna/wiki/_API Reference)
 + Taverna Web Client
