@@ -18,5 +18,5 @@
   + [HLA]()
   + [Model Layer]()
 + Contributors Guide
-  + [Workflow]()
-  + [PR Conventions](https://github.com/teamtaverna/taverna/wiki/pr-conventions)
+  + [Workflow](https://github.com/teamtaverna/taverna/wiki/_Workflow)
+  + [PR Conventions](https://github.com/teamtaverna/taverna/wiki/_PR Conventions)
