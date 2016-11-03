@@ -7,11 +7,20 @@
 + A system flexible enough to be applied in just about any food menu management use-case yet simple enough to be deployed in a jiffy!
 
 
+### Quick Overview
++ [Glossary](https://github.com/teamtaverna/taverna/wiki/_Glossary)
++ [HLA](https://github.com/teamtaverna/taverna/wiki/_HLA)
++ [Model Layer](https://github.com/teamtaverna/taverna/wiki/_Model-layer)
+
+### Structure
+
++ **Taverna Core** : Core is the power house of Taverna app, written in Python3 and Django 1.9. If you want to contribute to this project as a backend guy, the resources you need to get started fast can be found on the Taverna Core guide below.
+
++ **Taverna Web Client** : The admin interface for Taverna app. If you want to contribute to this project as a frontend engineer, the resources you need to get started fast can be found on the Taverna Web Client guide below.
+
++ **Taverna Integrations** : *WIP*
+
 ### Quick Guide
-+ Taverna
-  + [Glossary](https://github.com/teamtaverna/taverna/wiki/_Glossary)
-  + [HLA](https://github.com/teamtaverna/taverna/wiki/_HLA)
-  + [Model Layer](https://github.com/teamtaverna/taverna/wiki/_Model-layer)
 + Taverna Core
   + [Getting Started - Installation and Set Up](https://github.com/teamtaverna/core/blob/master/README.md)
   + [API Reference](https://github.com/teamtaverna/taverna/wiki/_API-Reference)
@@ -23,5 +32,5 @@
 + Taverna Integrations
   + [Slack - Getting started](https://github.com/teamtaverna/taverna/wiki/_Slack)
 + Contributors Guide
-  + [Workflow](https://github.com/teamtaverna/taverna/wiki/_Workflow)
+  + [General Workflow](https://github.com/teamtaverna/taverna/wiki/_Workflow)
   + [PR Conventions](https://github.com/teamtaverna/taverna/wiki/_PR-Conventions)
