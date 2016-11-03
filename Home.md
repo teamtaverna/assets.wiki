@@ -14,7 +14,7 @@
 
 ### Structure
 
-+ **Taverna Core** : Core is the power house of Taverna app, written in Python3 and Django 1.9. If you want to contribute to this project as a backend guy, the resources you need to get started fast can be found on the Taverna Core guide below.
++ **Taverna Core** : Core is the power house of Taverna app, written in [Python3](https://www.python.org/downloads/) and [Django 1.9](https://www.djangoproject.com/download/). If you want to contribute to this project as a backend guy, the resources you need to get started fast can be found on the Taverna Core guide below.
 
 + **Taverna Web Client** : The admin interface for Taverna app. If you want to contribute to this project as a frontend engineer, the resources you need to get started fast can be found on the Taverna Web Client guide below.
 
