@@ -12,8 +12,7 @@ A dish represents the actual food served as a given course under an option of a 
 
 ## MealOption
 
-A MealOption represents one of several alternative course/dish combinations to be served during a given meal. For example, we could hypothetically have 3 options for breakfast on Cycle Day 4 of the Andela Lagos timetable. 
-These could be:
+A MealOption represents one of several alternative course/dish combinations to be served during a given meal. For example, we could hypothetically have 3 options for breakfast on Cycle Day 4 of the Andela Lagos timetable and these could be:
  
 + OPTION 1 : Jollof Rice with Moin-Moin served with peppered chicken/beef as the main dish. Cake for dessert. 
 
