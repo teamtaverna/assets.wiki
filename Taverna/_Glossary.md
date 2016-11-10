@@ -1,3 +1,5 @@
+## Note: The following terms represent the models in core
+
 ## Meal
 
 A Meal represents one of the occasions during the day that food is scheduled to be served. For example breakfast, lunch, dinner, tea-break, snack-break, etc.
