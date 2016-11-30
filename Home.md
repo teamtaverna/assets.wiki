@@ -25,7 +25,7 @@
   + [Getting Started - Installation and Set Up](https://github.com/teamtaverna/core/blob/master/README.md)
   + [API Reference](https://github.com/teamtaverna/taverna/wiki/_API-Reference)
   + [Dealing With Migrations](https://github.com/teamtaverna/taverna/wiki/_Dealing-with-Migrations)
-  + [Running Tests]()
+  + [Running Tests](https://github.com/teamtaverna/taverna/wiki/Running-Tests-in-Taverna-Core)
 + Taverna Web Client
   + [Getting Started - Installation and Set Up](https://github.com/teamtaverna/taverna/wiki/_Getting-started)
   + [Running Tests]()
