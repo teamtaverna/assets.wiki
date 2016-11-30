@@ -6,22 +6,22 @@ Run all tests with this command
 $ ./manage.py test
 ```
 
-# Run all the tests in the package.tests module
+Run all the tests in the package.tests module
 ```
 $ ./manage.py test package.tests
 ```
 
-# Run all the tests found within a package
+Run all the tests found within a package
 ```
 $ ./manage.py test package
 ```
 
-# Run just one test case
+Run just one test case
 ```
 $ ./manage.py test package.tests.ClassTestCase
 ```
 
-# Run just one test method
+Run just one test method
 ```
 $ ./manage.py test package.tests.ClassTestCase.test_function
 ```
