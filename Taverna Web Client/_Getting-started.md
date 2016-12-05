@@ -34,3 +34,18 @@ To start the server
 ```
 npm run dev
 ```
+
+Folder structure
+
+```
+- lorem ipsum
+- lorem ipsum
+```
+
+
+Building out components
+
+```
+- lorem ipsum
+- lorem ipsum
+```
