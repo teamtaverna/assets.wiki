@@ -14,6 +14,8 @@ For better context, let us consider the case of Andela Lagos with a timetable th
 
 Note that meals may not be served on some cycle days e.g during weekends in Andela Lagos. The admin simply does not schedule any menu items on these days. Two properties, `ref_cycle_day` and `ref_cycle_date` are associated with a timetable to mark the reference cycle_day/date in time with which cycle_day for any other following date can be computed.
 
+An admin will be able to set the reference cycle day for a timetable to any date not just for that day. This way, we can easily the determine cycle_day for any date in the past, present or future and thus return the food schedule for that date.
+
 ## UserProfile
 
 A UserProfile is extra information about users that are not built into Django's default user model. Example can be google user id, facebook id, etc.
@@ -53,3 +55,9 @@ Weekday simply represents a day of the week e.g Monday, Tuesday, Saturday etc. T
 ## Event
 
 An event represents a date or range of dates to which a specific action can be assigned. For example, during Christmas when members of the organization go on break, an event (spanning the entire festive period) can be created and assigned a block action to prevent food scheduling or user ratings during that period.
+
+## Serve
+This relates menuitems that could be possibly served on a cycle day to the dates they are served and the vendor serving them.
+
+## Vendor
+Vendor represents the food service-provider.
