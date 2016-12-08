@@ -23,7 +23,7 @@
 ### Quick Guide
 + Taverna Core
   + [Getting Started - Installation and Set Up](https://github.com/teamtaverna/core/blob/master/README.md)
-  + [API Reference](https://github.com/teamtaverna/taverna/wiki/_API-Reference)
+  + [API Reference](core/_API-Reference.md)
   + [Dealing With Migrations](https://github.com/teamtaverna/taverna/wiki/_Dealing-with-Migrations)
   + [Running Tests](https://github.com/teamtaverna/taverna/wiki/_Running-Tests-in-Taverna-Core)
 + Taverna Web Client
