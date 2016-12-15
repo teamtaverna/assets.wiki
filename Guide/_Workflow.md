@@ -6,7 +6,7 @@
 * Assign yourself to the issue on Github.
 * Checkout to a new branch from staging using the issue number and a summary of the issue as the branch name. For example, `45__create_admin_page`.
 * We encourage atomic commits on feature branches.
-* Commit message should be in [imperative present tense](https://git-scm.com/book/ch5-2.html). In other words, use commands. `Instead of "I added tests for" or "Adding tests for," use "Add tests for."`
+* Commit message should be in [imperative present tense](https://git-scm.com/book/ch5-2.html). In other words, use commands. `Use "Add tests for." instead of "I added tests for" or "Adding tests for,"`
 * Ensure that the code is test driven.
 * Rebase continually with staging while working since that is the base branch for initial PR.
 * `For python/django projects`, Run flake 8 checks on your code using this command ` flake8 .` before pushing. Remember the dot after flake8 in the command.
