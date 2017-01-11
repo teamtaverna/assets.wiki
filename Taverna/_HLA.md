@@ -1,1 +1,1 @@
-![ERD DIAGRAM](https://www.lucidchart.com/publicSegments/view/a6700c03-e82e-4194-88bc-d48b7cc85f81/image.jpeg)
+![ERD DIAGRAM](https://www.lucidchart.com/publicSegments/view/a8a90ed3-c4d0-4875-ac6c-871342b0f2e9/image.png)
