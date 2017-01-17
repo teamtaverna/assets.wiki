@@ -10,4 +10,7 @@ Example
 
 + PR Description Template (Markdown)
 
+   * There should be a link to the issue being worked on from the PR
+
    * The description of the PR should say what the PR does.
+
