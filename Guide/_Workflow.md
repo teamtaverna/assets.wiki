@@ -21,4 +21,4 @@
 * Ensure all tests pass and ask one of the code reviewers who approved the card for production to merge to master.
 * Check that the application works well on production.
 * Move the Trello card `Done`.
-* Delete branch, close pull request and close issue.
+* Delete branch and close issue.
