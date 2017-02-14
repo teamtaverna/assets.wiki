@@ -27,7 +27,7 @@
   + [Dealing With Migrations](https://github.com/teamtaverna/taverna/wiki/_Dealing-with-Migrations)
   + [Running Tests](https://github.com/teamtaverna/taverna/wiki/_Running-Tests-in-Taverna-Core)
 + Taverna Web Client
-  + [Getting Started - Installation and Set Up](https://github.com/teamtaverna/taverna/wiki/_Getting-started)
+  + [Getting Started - Installation and Set Up](https://github.com/teamtaverna/web_client/blob/master/README.md)
   + [Running Tests]()
 + Taverna Integrations
   + [Slack - Getting started](https://github.com/teamtaverna/taverna/wiki/_Slack)
