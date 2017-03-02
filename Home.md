@@ -26,7 +26,7 @@
   + [API Reference](core/apiReference.md)
   + [Dealing With Migrations](https://github.com/teamtaverna/taverna/wiki/_Dealing-with-Migrations)
   + [Running Tests](https://github.com/teamtaverna/taverna/wiki/_Running-Tests-in-Taverna-Core)
-  + [Working With Graphql and Postman]((https://github.com/teamtaverna/wiki/_Working_with_Graphql_and_Postman)
+  + [Working With Graphql and Postman](https://github.com/teamtaverna/wiki/_Working_with_Graphql_and_Postman)
 + Taverna Web Client
   + [Getting Started - Installation and Set Up](https://github.com/teamtaverna/web_client/blob/master/README.md)
   + [Running Tests]()
