@@ -14,7 +14,7 @@
 
 + **[FOODBOARD CORE](https://github.com/teamtaverna/core)** : Core is the powerhouse of FoodBoard app, written in [Python3](https://www.python.org/downloads/) and [Django 1.11](https://www.djangoproject.com/download/). If you are contributing to this project as a backend guy, the resources you need to get started fast can be found in the FoodBoard Core guide below.
 
-+ **[FOODBOARD WEB CLIENT](https://github.com/teamtaverna/web_client)** : The web client interface for Taverna app. If you are contributing to this project as a frontend engineer, the resources you need to get started fast can be found in the FoodBoard Web Client guide below. `Note that this project is not currently being worked on.`
++ **[FOODBOARD WEB CLIENT](https://github.com/teamtaverna/web_client)** : The web client interface for FoodBoard app. If you are contributing to this project as a frontend engineer, the resources you need to get started fast can be found in the FoodBoard Web Client guide below. `Note that this project is not currently being worked on.`
 
 + **[FOODBOARD INTEGRATIONS](https://github.com/teamtaverna/slack_integration)** : *WIP*
 
