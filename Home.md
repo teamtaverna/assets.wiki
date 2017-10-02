@@ -31,5 +31,5 @@
 + FoodBoard Integrations
   + [Slack - Getting started](https://github.com/teamtaverna/assets/wiki/_Slack)
 + Contributors Guide
-  + [General Workflow](https://github.com/teamtaverna/assets/wiki/_Workflow-(Deprecated))
+  + [General Workflow (Deprecated)](https://github.com/teamtaverna/assets/wiki/_Workflow-(Deprecated))
   + [PR Conventions](https://github.com/teamtaverna/assets/wiki/_PR-Conventions)
